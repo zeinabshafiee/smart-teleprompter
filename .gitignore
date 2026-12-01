@@ -1,0 +1,17 @@
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+models/
+*.bin
+*.pt
+*.onnx
+node_modules/
+dist/
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
